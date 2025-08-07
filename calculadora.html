@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Calculadora Básica</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <main class="contenedor">
+    <h1>Calculadora</h1>
+
+    <section>
+      <input type="number" id="num1" placeholder="Numero 1">
+      <input type="number" id="num2" placeholder="Numero 2">
+    </section>
+
+    <section class="botones">
+      <button onclick="sumar()">+</button>
+      <button onclick="restar()">−</button>
+      <button onclick="multiplicar()">×</button>
+      <button onclick="dividir()">÷</button>
+    </section>
+
+    <section id="resultado">Resultado: </section>
+  </main>
+
+  <script src="js/calculadora.js"></script>
+</body>
+</html>
